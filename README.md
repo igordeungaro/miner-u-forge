@@ -1110,3 +1110,12 @@ This repository is licensed under the [MinerU Open Source License](https://githu
 - [Magic-HTML (Mixed web page extraction tool)](https://github.com/opendatalab/magic-html)
 - [Magic-Doc (Fast speed ppt/pptx/doc/docx/pdf extraction tool)](https://github.com/InternLM/magic-doc) 
 - [Dingo: A Comprehensive AI Data Quality Evaluation Tool](https://github.com/MigoXLab/dingo)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [opendatalab/MinerU](https://github.com/opendatalab/MinerU), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: própria do projeto (ver o arquivo LICENSE) (mantida sem alterações).
+
+**Fonte original:** https://github.com/opendatalab/MinerU
